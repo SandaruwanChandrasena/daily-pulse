@@ -1,6 +1,8 @@
 <div align="center">
 
-# 📰 Daily Pulse
+<img src="assets/icon/icon.png" width="110" alt="Daily Pulse app icon">
+
+# Daily Pulse
 
 A clean news app for Android, built with **Flutter**, **Provider** and **NewsAPI.org**.<br>
 Browse top headlines by category, search the news, save stories for later, and read them in light or dark mode — even offline.

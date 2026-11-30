@@ -4,12 +4,12 @@ import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../config/app_info.dart';
-import '../config/app_theme.dart';
 import '../providers/news_provider.dart';
 import '../providers/onboarding_provider.dart';
 import '../providers/search_provider.dart';
 import '../providers/theme_provider.dart';
 import '../utils/confirm_dialog.dart';
+import '../widgets/common/app_icon_mark.dart';
 import '../widgets/common/app_logo.dart';
 import '../widgets/common/page_title.dart';
 import 'interests_screen.dart';
@@ -87,7 +87,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
       context: context,
       applicationName: AppInfo.name,
       applicationVersion: 'Version $version',
-      applicationIcon: const _AppIcon(size: 48),
+      applicationIcon: const AppIconMark(size: 48),
       applicationLegalese: '© 2026 ${AppInfo.developer}',
       children: const [
         SizedBox(height: 16),
@@ -240,13 +240,13 @@ class _AppCard extends StatelessWidget {
       ),
       child: Row(
         children: [
-          const _AppIcon(size: 56),
+          const AppIconMark(size: 56),
           const SizedBox(width: 14),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const AppLogo(fontSize: 22),
+                const AppLogo(fontSize: 22, showIcon: false),
                 const SizedBox(height: 4),
                 Text(
                   AppInfo.tagline,
@@ -258,30 +258,6 @@ class _AppCard extends StatelessWidget {
             ),
           ),
         ],
-      ),
-    );
-  }
-}
-
-/// A small red square with a pulse icon, like the app icon.
-class _AppIcon extends StatelessWidget {
-  final double size;
-
-  const _AppIcon({required this.size});
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      width: size,
-      height: size,
-      decoration: BoxDecoration(
-        color: AppTheme.brandRed,
-        borderRadius: BorderRadius.circular(size * 0.25),
-      ),
-      child: Icon(
-        Icons.monitor_heart_outlined,
-        color: Colors.white,
-        size: size * 0.6,
       ),
     );
   }

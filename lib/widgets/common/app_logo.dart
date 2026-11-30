@@ -1,10 +1,14 @@
 import 'package:flutter/material.dart';
 
-/// The "Daily Pulse" logo text: "Daily" in dark, "Pulse" in red.
+import 'app_icon_mark.dart';
+
+/// The "Daily Pulse" logo: the app icon, then "Daily" in dark and "Pulse" in red.
+/// Set [showIcon] to false where a bigger icon is already shown nearby.
 class AppLogo extends StatelessWidget {
   final double fontSize;
+  final bool showIcon;
 
-  const AppLogo({super.key, this.fontSize = 24});
+  const AppLogo({super.key, this.fontSize = 24, this.showIcon = true});
 
   @override
   Widget build(BuildContext context) {
@@ -17,7 +21,7 @@ class AppLogo extends StatelessWidget {
       height: 1.2,
     );
 
-    return Text.rich(
+    final text = Text.rich(
       TextSpan(
         children: [
           TextSpan(
@@ -30,6 +34,17 @@ class AppLogo extends StatelessWidget {
           ),
         ],
       ),
+    );
+
+    if (!showIcon) return text;
+
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        AppIconMark(size: fontSize * 1.25),
+        SizedBox(width: fontSize * 0.4),
+        text,
+      ],
     );
   }
 }
