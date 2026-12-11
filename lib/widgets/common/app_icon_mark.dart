@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The app icon (red square, white pulse line, live dot), drawn in code
 /// so it stays sharp at any size and needs no image file.

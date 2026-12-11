@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A big grey icon, a bold title and a short message.
 /// Used when there is nothing to show (no news, no results, nothing saved).

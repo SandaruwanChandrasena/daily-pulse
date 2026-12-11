@@ -43,8 +43,9 @@ dependencies:
   share_plus: ^13.3.1
   package_info_plus: ^10.2.2
   shared_preferences_android: ">=2.4.28 <2.5.0"
-  google_fonts: ^8.2.1
+  google_fonts: 9.0.0
 
+  material_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter

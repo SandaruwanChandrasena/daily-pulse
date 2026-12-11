@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A big bold title for the top of a tab, like "Explore" or "Search".
 class PageTitle extends StatelessWidget {

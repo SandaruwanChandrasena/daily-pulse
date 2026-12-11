@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Shows an icon, a message and a "Try again" button.
 /// We will reuse this on the Search and Category screens.

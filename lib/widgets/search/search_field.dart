@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A rounded grey search box with a search icon and a clear (✖) button.
 class SearchField extends StatelessWidget {

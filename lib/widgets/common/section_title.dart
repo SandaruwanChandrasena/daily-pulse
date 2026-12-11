@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A bold section title, like "Latest News".
 /// It can show a small button on the right, like "See All".

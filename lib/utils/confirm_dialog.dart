@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Shows an "Are you sure?" box. Returns true only if the user taps [confirmLabel].
 Future<bool> showConfirmDialog(

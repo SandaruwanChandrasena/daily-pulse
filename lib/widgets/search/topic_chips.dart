@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// #Topic chips. Tap a chip to search that topic.
 /// [scrollable] = one sideways row. Otherwise the chips wrap to new lines.

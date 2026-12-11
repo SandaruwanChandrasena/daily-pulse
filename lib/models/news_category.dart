@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// One news category. [id] is the name NewsAPI uses, [label] is what users see.
 /// [color] is used for the icon on the Explore screen.

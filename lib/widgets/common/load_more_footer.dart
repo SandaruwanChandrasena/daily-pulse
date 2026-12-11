@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The row at the end of a news list: a spinner while loading more,
 /// "tap to try again" after an error, or "You're all caught up".

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A full-width bar with an icon and a short message (offline, notes, errors).
 class InfoBar extends StatelessWidget {
