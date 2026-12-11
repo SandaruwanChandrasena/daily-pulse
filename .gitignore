@@ -45,3 +45,6 @@ app.*.map.json
 # Secret API key. Never push this file.
 # Use lib/config/api_keys.example.dart as a template.
 lib/config/api_keys.dart
+
+# Gradle build output
+android/build/
