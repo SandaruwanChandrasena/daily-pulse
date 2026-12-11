@@ -46,5 +46,5 @@ app.*.map.json
 # Use lib/config/api_keys.example.dart as a template.
 lib/config/api_keys.dart
 
-# Gradle build output
+# Gradle build 
 android/build/
