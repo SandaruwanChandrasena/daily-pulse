@@ -7,8 +7,8 @@
 A clean news app for Android, built with **Flutter**, **Provider** and **NewsAPI.org**.<br>
 Browse top headlines by category, search the news, save stories for later, and read them in light or dark mode — even offline.
 
-![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-3.50%2B-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-3.14%2B-0175C2?logo=dart&logoColor=white)
 ![State](https://img.shields.io/badge/State-Provider-D32F2F)
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
 ![Tests](https://img.shields.io/badge/Unit%20tests-46%20passing-brightgreen)
@@ -96,7 +96,8 @@ Browse top headlines by category, search the news, save stories for later, and r
 
 ### 1️⃣ What you need
 
-- Flutter 3.x (Dart 3)
+- **Flutter 3.50 or newer** (Dart 3.14 or newer)
+- The Android SDK (it comes with Android Studio)
 - An Android phone or emulator
 - A free API key from [newsapi.org/register](https://newsapi.org/register)
 
@@ -139,6 +140,9 @@ The APK is at `build/app/outputs/flutter-apk/app-release.apk`.
 > [!WARNING]
 > Please run the app on **Android**. NewsAPI's free plan blocks requests from a web browser.
 
+> [!NOTE]
+> The Android build uses **Gradle 9.3.1** and **Android Gradle Plugin 9.1.1**. Flutter 3.50 needs at least these versions. They are set in `android/gradle/wrapper/gradle-wrapper.properties` and `android/settings.gradle.kts`.
+
 ## 📦 Packages Used
 
 | Package | Why |
@@ -152,6 +156,7 @@ The APK is at `build/app/outputs/flutter-apk/app-release.apk`.
 | [`share_plus`](https://pub.dev/packages/share_plus) | Shares a story |
 | [`package_info_plus`](https://pub.dev/packages/package_info_plus) | Shows the app version in Settings |
 | [`google_fonts`](https://pub.dev/packages/google_fonts) | Archivo (titles) and Inter (body text) |
+| [`material_ui`](https://pub.dev/packages/material_ui) | Material widgets. Flutter moved them out of the framework, so the app uses this package instead of `package:flutter/material.dart` |
 | [`flutter_launcher_icons`](https://pub.dev/packages/flutter_launcher_icons) | Makes the app icon (dev only) |
 
 > [!NOTE]
